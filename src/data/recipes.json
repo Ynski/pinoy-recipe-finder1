@@ -1,0 +1,18 @@
+[
+  {
+    "id": 1,
+    "title": "Adobo",
+    "description": "Classic Filipino chicken or pork adobo with soy sauce and vinegar.",
+    "image": "/data/adobo.jpg",
+    "ingredients": ["Chicken or Pork", "Soy Sauce", "Vinegar", "Garlic", "Bay Leaves", "Peppercorns"],
+    "steps": ["Marinate meat in soy sauce, vinegar, and garlic.", "Simmer with bay leaves and peppercorns until tender.", "Serve with rice."]
+  },
+  {
+    "id": 2,
+    "title": "Sinigang na Baboy",
+    "description": "Sour tamarind soup with pork and vegetables.",
+    "image": "/data/sinigang.jpg",
+    "ingredients": ["Pork", "Tamarind Paste", "Tomatoes", "Radish", "Water Spinach", "Eggplant"],
+    "steps": ["Boil pork with tomatoes until tender.", "Add tamarind paste and vegetables.", "Simmer until vegetables are cooked."]
+  }
+]
